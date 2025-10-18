@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border-style: none;
+    list-style-type: none;
+}
+
+:root {
+    --text-heading-1: 36px;
+    --text-body-m: 16px;
+    --color-primary: #50589C;
+    --color-light: #FFFFFF;
+}
+
+body {
+    font-size: var(--text-body-m);
+}
+
+.button {
+    padding: 10px;
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    font-size: var(--text-body-m);
+}
